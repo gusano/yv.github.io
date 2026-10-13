@@ -1,5 +1,6 @@
 ---
-layout: default
+layout: null
+redirect_to: https://yvanvolochine.bandcamp.com
 title: Yvan Volochine
 tagline: music
 group: index

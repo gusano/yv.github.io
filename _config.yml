@@ -9,6 +9,7 @@ url: "http://mywebsite.com"
 # Build settings
 theme: minima
 plugins:
+  - jekyll-redirect-from
   - jekyll-postcss-v2
 
 postcss:
